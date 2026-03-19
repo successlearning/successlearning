@@ -1,0 +1,5 @@
+<app-nav-header #navHeader *ngIf="router.url !== '/login' "></app-nav-header>
+<div #navHeaderFiller *ngIf="router.url !== '/login' "></div>
+<router-outlet></router-outlet>
+<app-footer *ngIf="router.url !== '/login' "></app-footer>
+<app-contact></app-contact>
